@@ -1,4 +1,4 @@
-# Trek 每日价格扫描 — 2026-11-28
+# Trek 每日价格扫描 — 2026-11-29
 
 状态：**COMPLETE**
 
@@ -6,16 +6,16 @@
 
 ## 覆盖与健康
 
-- 扫描时间：2026-11-28 14:29–14:41 PST
+- 扫描时间：2026-11-29 14:40–14:52 PST
 - Profile：`conus`
-- 成功报价：572
+- 成功报价：567
 - Coverage cells：`{"complete": 1881, "subdivided": 114}`
-- Offer tasks：`{"complete": 572, "ignored": 88}`
+- Offer tasks：`{"complete": 567, "ignored": 87}`
 - Trek 官方美国本土店铺：1869
 - Locally 可扫描店铺：1423
 - 有门店标记的州/DC：49
 - 缺失门店标记的州/DC：无
-- 有库存的门店-变体对：572
+- 有库存的门店-变体对：567
 - 已发现但尚未完成逐店取价：0
 - 饱和网格（含已细分父节点）：114
 - Source errors：0
@@ -87,12 +87,16 @@
 
 ## 较上次完整 conus 扫描的变化
 
-对比基准：2026-11-26 16:33–16:46 PST → 2026-11-28 14:29–14:41 PST
+对比基准：2026-11-28 14:29–14:41 PST → 2026-11-29 14:40–14:52 PST
 
-- 降价：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Towpath Bike $2,999.97 → $2,849.99
-- 涨价：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / NBX Bikes $2,999.97 → $3,499.99
-- 库存消失：Trek Domane SL 5 Gen 4 / Dark Star to Bronze Age Fade / 56 / Jax Bicycle Center
-- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / SCHEELS ALL SPORTS
+- 降价：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / NBX Bikes $3,499.99 → $2,999.97
+- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Ride615 Bicycle Shop
+- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Pro Bike + Run - Robinson / Curbside Pickup Available
+- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Broomfield
+- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Fort Collins
+- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Trek Bicycle Jacksonville Lakeshore
+- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Revolution Bicycles
+- 库存消失：Trek Checkpoint SL 6 AXS Gen 3 / Era White/Buff Beige / ML / Trek Bicycle Lees Summit
 
 ## 数据质量规则
 
