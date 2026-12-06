@@ -1,4 +1,4 @@
-# Trek 每日价格扫描 — 2026-12-05
+# Trek 每日价格扫描 — 2026-12-06
 
 状态：**COMPLETE**
 
@@ -6,16 +6,16 @@
 
 ## 覆盖与健康
 
-- 扫描时间：2026-12-05 14:41–14:54 PST
+- 扫描时间：2026-12-06 14:46–14:58 PST
 - Profile：`conus`
-- 成功报价：565
+- 成功报价：568
 - Coverage cells：`{"complete": 1881, "subdivided": 114}`
-- Offer tasks：`{"complete": 565, "ignored": 85}`
+- Offer tasks：`{"complete": 568, "ignored": 85}`
 - Trek 官方美国本土店铺：1869
 - Locally 可扫描店铺：1420
 - 有门店标记的州/DC：49
 - 缺失门店标记的州/DC：无
-- 有库存的门店-变体对：565
+- 有库存的门店-变体对：568
 - 已发现但尚未完成逐店取价：0
 - 饱和网格（含已细分父节点）：114
 - Source errors：0
@@ -194,15 +194,13 @@
 
 ## 较上次完整 conus 扫描的变化
 
-对比基准：2026-12-04 15:14–15:27 PST → 2026-12-05 14:41–14:54 PST
+对比基准：2026-12-05 14:41–14:54 PST → 2026-12-06 14:46–14:58 PST
 
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Trek Bicycle Tustin
-- 新增库存：Trek Checkpoint SL 6 AXS Gen 3 / Dark Green/Ivy Smoke Splatter / ML / Trek Bicycle Wilmington
-- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Ride615 Bicycle Shop
-- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Napa
-- 库存消失：Trek Checkpoint SL 6 AXS Gen 3 / Dark Green/Ivy Smoke Splatter / ML / Bob's Bicycle Shop
-- 库存消失：Trek Checkpoint SL 6 AXS Gen 3 / Era White/Buff Beige / ML / World of Bikes
-- 库存消失：Trek Checkpoint SL 6 AXS Gen 3 / White Prismatic / ML / Zane's Cycles
+- 新增库存：Trek Domane SL 5 Gen 4 / Dark Star to Bronze Age Fade / 56 / Danny's Cycles - Scarsdale
+- 新增库存：Trek Domane SL 5 Gen 4 / Ivy Smoke / 56 / Danny's Cycles - Scarsdale
+- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Bike Tek
+- 新增库存：Trek Domane SL 6 Gen 4 / Dark Star to Bronze Age Fade / 56 / Danny's Cycles - Scarsdale
+- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Trek Bicycle Fresno
 
 ## 数据质量规则
 
