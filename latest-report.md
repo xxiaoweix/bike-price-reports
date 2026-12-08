@@ -1,4 +1,4 @@
-# Trek 每日价格扫描 — 2026-12-06
+# Trek 每日价格扫描 — 2026-12-07
 
 状态：**COMPLETE**
 
@@ -6,7 +6,7 @@
 
 ## 覆盖与健康
 
-- 扫描时间：2026-12-06 14:46–14:58 PST
+- 扫描时间：2026-12-07 21:00–21:12 PST
 - Profile：`conus`
 - 成功报价：568
 - Coverage cells：`{"complete": 1881, "subdivided": 114}`
@@ -112,7 +112,6 @@
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=16958) | $4,399.99 | Bike Mart -  Richardson | Richardson, TX | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=33246) | $4,399.99 | Bike Rack Inc | St Charles, IL | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=107381) | $4,399.99 | Black Tire Bike Company | Marshalltown, IA | Era White/Buff Beige | ML | 197216228257 |
-| [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=38394) | $4,399.99 | Blue Ridge Cyclery - Downtown | Charlottesville, VA | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=17604) | $4,399.99 | Cahaba Cycles - Cahaba Heights | Vestavia Hills, AL | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=21759) | $4,399.99 | Capps Bike Shop | Topeka, KS | Era White/Buff Beige | ML | 197216228257 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=16693) | $4,399.99 | Eddy's Bike Shop | Stow, OH | Era White/Buff Beige | ML | 197216228257 |
@@ -194,13 +193,13 @@
 
 ## 较上次完整 conus 扫描的变化
 
-对比基准：2026-12-05 14:41–14:54 PST → 2026-12-06 14:46–14:58 PST
+对比基准：2026-12-06 14:46–14:58 PST → 2026-12-07 21:00–21:12 PST
 
-- 新增库存：Trek Domane SL 5 Gen 4 / Dark Star to Bronze Age Fade / 56 / Danny's Cycles - Scarsdale
-- 新增库存：Trek Domane SL 5 Gen 4 / Ivy Smoke / 56 / Danny's Cycles - Scarsdale
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Bike Tek
-- 新增库存：Trek Domane SL 6 Gen 4 / Dark Star to Bronze Age Fade / 56 / Danny's Cycles - Scarsdale
-- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Trek Bicycle Fresno
+- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Bike Authority
+- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Trek Bicycle Tacoma North End
+- 涨价：Trek Domane SL 6 Gen 4 / Lunar Silver / 56 / Trek El Paso West $4,599.99 → $5,149.99
+- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / SCHEELS ALL SPORTS
+- 库存消失：Trek Checkpoint SL 6 AXS Gen 3 / Dark Green/Ivy Smoke Splatter / ML / Blue Ridge Cyclery - Downtown
 
 ## 数据质量规则
 
