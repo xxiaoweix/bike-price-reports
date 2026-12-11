@@ -1,4 +1,4 @@
-# Trek 每日价格扫描 — 2026-12-09
+# Trek 每日价格扫描 — 2026-12-11
 
 状态：**COMPLETE**
 
@@ -6,11 +6,11 @@
 
 ## 覆盖与健康
 
-- 扫描时间：2026-12-09 22:14–22:27 PST
+- 扫描时间：2026-12-11 00:03–00:16 PST
 - Profile：`conus`
 - 成功报价：570
 - Coverage cells：`{"complete": 1881, "subdivided": 114}`
-- Offer tasks：`{"complete": 570, "ignored": 87}`
+- Offer tasks：`{"complete": 570, "ignored": 83}`
 - Trek 官方美国本土店铺：1869
 - Locally 可扫描店铺：1419
 - 有门店标记的州/DC：49
@@ -144,7 +144,6 @@
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=277890) | $4,399.99 | Trek Bicycle Fairfield | Fairfield, CT | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=200872) | $4,399.99 | Trek Bicycle Fort Worth South | Fort Worth, TX | Era White/Buff Beige | ML | 197216228257 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=334998) | $4,399.99 | Trek Bicycle Fresno | Fresno, CA | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
-| [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=251346) | $4,399.99 | Trek Bicycle Geneva | Geneva, NY | Era White/Buff Beige | ML | 197216228257 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=333952) | $4,399.99 | Trek Bicycle Gig Harbor | Gig Harbor, WA | Era White/Buff Beige | ML | 197216228257 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=304500) | $4,399.99 | Trek Bicycle Grand Blanc | Flint, MI | Era White/Buff Beige | ML | 197216228257 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=242719) | $4,399.99 | Trek Bicycle Grand Junction | Grand Junction, CO | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
@@ -191,15 +190,16 @@
 
 ## 较上次完整 conus 扫描的变化
 
-对比基准：2026-12-08 17:50–18:03 PST → 2026-12-09 22:14–22:27 PST
+对比基准：2026-12-09 22:14–22:27 PST → 2026-12-11 00:03–00:16 PST
 
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Hillyard Bicycle
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Landry's Bicycles - Needham
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Cincinnati Blue Ash
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Trek Bicycle San Antonio South
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Wheat Ridge Cyclery
-- 库存消失：Trek Checkpoint SL 6 AXS Gen 3 / Dark Green/Ivy Smoke Splatter / ML / Bicycle Garage Indy & BGI Fitness - Southport Road
-- 库存消失：Trek Domane SL 5 Gen 4 / Era White/Glowstick/Coral Fade / 56 / Sandstone Cycles
+- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / High Mountain Sports
+- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Lakeland
+- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Verona
+- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Sunnyside Sports
+- 库存消失：Trek Domane SL 5 Gen 4 / Dark Star to Bronze Age Fade / 56 / Danny's Cycles - Scarsdale
+- 库存消失：Trek Domane SL 5 Gen 4 / Ivy Smoke / 56 / Danny's Cycles - Scarsdale
+- 库存消失：Trek Checkpoint SL 6 AXS Gen 3 / Era White/Buff Beige / ML / Trek Bicycle Geneva
+- 库存消失：Trek Domane SL 6 Gen 4 / Dark Star to Bronze Age Fade / 56 / Danny's Cycles - Scarsdale
 
 ## 数据质量规则
 
