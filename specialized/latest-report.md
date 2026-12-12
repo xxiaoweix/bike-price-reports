@@ -13,9 +13,9 @@ Scope: systematic CONUS official-inventory discovery plus compatible public stor
 - Missing states/DC: AL, AR, DC, DE, LA, MD, ME, MS, NC, ND, NE, NM, OH, RI, VT, WV, WY
 - Storefront search attempts: 350
 - Unique storefront hosts attempted: 105
-- Searchable storefront hosts: 77
+- Searchable storefront hosts: 78
 - Hosts exposing BRAIN-compatible product candidates: 66
-- Unavailable storefront hosts (403/404): 26
+- Unavailable storefront hosts (403/404): 25
 - Warning storefront hosts: 2
 - Exact, in-stock verified offers: 107
 
@@ -134,4 +134,4 @@ Scope: systematic CONUS official-inventory discovery plus compatible public stor
 - Note: No target-model inventory was returned by the official discovery endpoint for 17 CONUS state/DC codes: AL, AR, DC, DE, LA, MD, ME, MS, NC, ND, NE, NM, OH, RI, VT, WV, WY.
 - Note: 6 dealer storefront fetches were unavailable and excluded from this run; they will be retried on the next daily scan.
 
-- Comparison: compared against 2026-12-10; changes=0
+- Comparison: compared against 2026-12-11; changes=0
