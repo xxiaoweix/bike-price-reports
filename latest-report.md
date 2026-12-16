@@ -1,4 +1,4 @@
-# Trek 每日价格扫描 — 2026-12-15
+# Trek 每日价格扫描 — 2026-12-16
 
 状态：**COMPLETE**
 
@@ -6,16 +6,16 @@
 
 ## 覆盖与健康
 
-- 扫描时间：2026-12-15 23:42–23:54 PST
+- 扫描时间：2026-12-16 15:02–15:14 PST
 - Profile：`conus`
-- 成功报价：569
+- 成功报价：570
 - Coverage cells：`{"complete": 1881, "subdivided": 114}`
-- Offer tasks：`{"complete": 569, "ignored": 84}`
+- Offer tasks：`{"complete": 570, "ignored": 92}`
 - Trek 官方美国本土店铺：1869
-- Locally 可扫描店铺：1420
+- Locally 可扫描店铺：1419
 - 有门店标记的州/DC：49
 - 缺失门店标记的州/DC：无
-- 有库存的门店-变体对：569
+- 有库存的门店-变体对：570
 - 已发现但尚未完成逐店取价：0
 - 饱和网格（含已细分父节点）：114
 - Source errors：0
@@ -190,12 +190,12 @@
 
 ## 较上次完整 conus 扫描的变化
 
-对比基准：2026-12-15 04:39–04:51 PST → 2026-12-15 23:42–23:54 PST
+对比基准：2026-12-15 23:42–23:54 PST → 2026-12-16 15:02–15:14 PST
 
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Western Cycle
-- 库存消失：Trek Domane SL 5 Gen 4 / Dark Star to Bronze Age Fade / 56 / Trek Bicycle Pasadena
-- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Ride615 Bicycle Shop
-- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Trek Bicycle Omaha Midtown
+- 降价：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Scheller's Fitness & Cycling - Evansville $3,499.99 → $2,999.99
+- 降价：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Scheller's Fitness & Cycling - Veterans Pkwy $3,399.00 → $2,999.99
+- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Fair Wheel Bikes
+- 涨价：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / West Michigan Bike & Fitness $2,999.97 → $3,499.99
 
 ## 数据质量规则
 
