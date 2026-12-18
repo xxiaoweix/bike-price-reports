@@ -4,16 +4,16 @@ Scope: systematic CONUS official-inventory discovery plus compatible public stor
 - Coverage method: conus_grid_300_miles
 
 - Official inventory points: 40
-- Official retailers discovered: 127
+- Official retailers discovered: 126
 - Official inventory queries: 320
 - Successful official inventory queries: 320
 - Failed official inventory queries: 0
-- Official inventory queries at observed 25-store cap: 6
+- Official inventory queries at observed 25-store cap: 4
 - States/DC with returned target inventory: 32/49
 - Missing states/DC: AL, AR, DC, DE, LA, MD, ME, MS, NC, ND, NE, NM, OH, RI, VT, WV, WY
-- Storefront search attempts: 344
-- Unique storefront hosts attempted: 105
-- Searchable storefront hosts: 78
+- Storefront search attempts: 342
+- Unique storefront hosts attempted: 104
+- Searchable storefront hosts: 77
 - Hosts exposing BRAIN-compatible product candidates: 66
 - Unavailable storefront hosts (403/404): 25
 - Warning storefront hosts: 2
@@ -130,8 +130,8 @@ Scope: systematic CONUS official-inventory discovery plus compatible public stor
 | Specialized Roubaix SL8 Comp Shimano 105 Di2 (2026) | $4500.00 | [Village Peddler](https://www.villagepeddler.com/product/specialized-roubaix-sl8-comp-1244666-1.htm) | 58 | 94426-5258 | Gloss Glacial Metallic/White |
 
 - Note: Coverage is limited to CONUS retailers returned from the official inventory endpoint and storefronts with a public BRAIN-compatible MPN search path.
-- Note: 6/320 official inventory queries returned 25 retailers, the observed per-query cap; the result is systematic discovery coverage, not a complete retailer enumeration.
+- Note: 4/320 official inventory queries returned 25 retailers, the observed per-query cap; the result is systematic discovery coverage, not a complete retailer enumeration.
 - Note: No target-model inventory was returned by the official discovery endpoint for 17 CONUS state/DC codes: AL, AR, DC, DE, LA, MD, ME, MS, NC, ND, NE, NM, OH, RI, VT, WV, WY.
 - Note: 6 dealer storefront fetches were unavailable and excluded from this run; they will be retried on the next daily scan.
 
-- Comparison: compared against 2026-12-16; changes=0
+- Comparison: compared against 2026-12-17; changes=0
