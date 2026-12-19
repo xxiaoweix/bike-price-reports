@@ -1,4 +1,4 @@
-# Trek 每日价格扫描 — 2026-12-18
+# Trek 每日价格扫描 — 2026-12-19
 
 状态：**COMPLETE**
 
@@ -6,16 +6,16 @@
 
 ## 覆盖与健康
 
-- 扫描时间：2026-12-18 12:30–12:43 PST
+- 扫描时间：2026-12-19 11:49–12:02 PST
 - Profile：`conus`
-- 成功报价：572
+- 成功报价：571
 - Coverage cells：`{"complete": 1881, "subdivided": 114}`
-- Offer tasks：`{"complete": 572, "ignored": 87}`
+- Offer tasks：`{"complete": 571, "ignored": 83}`
 - Trek 官方美国本土店铺：1869
 - Locally 可扫描店铺：1420
 - 有门店标记的州/DC：49
 - 缺失门店标记的州/DC：无
-- 有库存的门店-变体对：572
+- 有库存的门店-变体对：571
 - 已发现但尚未完成逐店取价：0
 - 饱和网格（含已细分父节点）：114
 - Source errors：0
@@ -108,11 +108,9 @@
 
 ## 较上次完整 conus 扫描的变化
 
-对比基准：2026-12-17 12:33–12:46 PST → 2026-12-18 12:30–12:43 PST
+对比基准：2026-12-18 12:30–12:43 PST → 2026-12-19 11:49–12:02 PST
 
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Tampa Carrollwood
-- 涨价：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / The Sports Den $2,999.97 → $2,999.99
-- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Paramus
+- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Bike Mart -  Richardson
 
 ## 数据质量规则
 
