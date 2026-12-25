@@ -1,4 +1,4 @@
-# Trek 每日价格扫描 — 2026-12-24
+# Trek 每日价格扫描 — 2026-12-25
 
 状态：**COMPLETE**
 
@@ -6,11 +6,11 @@
 
 ## 覆盖与健康
 
-- 扫描时间：2026-12-24 13:17–13:29 PST
+- 扫描时间：2026-12-25 13:18–13:29 PST
 - Profile：`conus`
 - 成功报价：568
 - Coverage cells：`{"complete": 1881, "subdivided": 114}`
-- Offer tasks：`{"complete": 568, "ignored": 83}`
+- Offer tasks：`{"complete": 568, "ignored": 85}`
 - Trek 官方美国本土店铺：1869
 - Locally 可扫描店铺：1420
 - 有门店标记的州/DC：49
@@ -191,11 +191,9 @@
 
 ## 较上次完整 conus 扫描的变化
 
-对比基准：2026-12-23 13:18–13:31 PST → 2026-12-24 13:17–13:29 PST
+对比基准：2026-12-24 13:17–13:29 PST → 2026-12-25 13:18–13:29 PST
 
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Paramus
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Wheel & Sprocket - Appleton
-- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Freewheel Bike Richfield
+没有检测到报价变化。
 
 ## 数据质量规则
 
