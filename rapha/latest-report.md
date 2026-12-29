@@ -8,8 +8,8 @@ Scope: selected men's Rapha SKUs. Sizes: M. Includes Trek US online and public L
 - Successful Trek product requests: 3
 - Failed Trek product requests: 0
 - Online in-stock SKU combinations: 0
-- Locally stocked store × SKU pairs: 39
-- Locally price-verified store offers: 38
+- Locally stocked store × SKU pairs: 41
+- Locally price-verified store offers: 40
 - Locally stocked pairs without verified store price: 1
 - Locally completed CONUS queries: 405; saturated: 30
 - Locally failed discovery queries: 0
@@ -32,7 +32,9 @@ Scope: selected men's Rapha SKUs. Sizes: M. Includes Trek US online and public L
 | [Rapha Pro Team Training Cycling Bib Shorts (Men's)](https://trek.locally.com/product/1914868/rapha-47307?store=64939) | $210.00 | $210 / 0.0% | rapha_locally_widget | A&B Cycle | Black | M | 5324607 | 5059526345138 |
 | [Rapha Pro Team Training Cycling Bib Shorts (Men's)](https://trek.locally.com/product/1914868/rapha-47307?store=21327) | $210.00 | $210 / 0.0% | rapha_locally_widget | Wheels Unlimited | Black | M | 5324607 | 5059526345138 |
 | [Rapha Pro Team Training Cycling Bib Shorts (Men's)](https://trek.locally.com/product/1914868/rapha-47307?store=35624) | $210.00 | $210 / 0.0% | rapha_locally_widget | BICYCLE CONNECTION MD | Black | M | 5324607 | 5059526345138 |
+| [Rapha Pro Team Training Cycling Bib Shorts (Men's)](https://trek.locally.com/product/1914868/rapha-47307?store=109499) | $210.00 | $210 / 0.0% | rapha_locally_widget | Sheridan Bicycle Company | Black | M | 5324607 | 5059526345138 |
 | [Rapha Pro Team Training Cycling Bib Shorts (Men's)](https://trek.locally.com/product/1914868/rapha-47307?store=389944) | $210.00 | $210 / 0.0% | rapha_locally_widget | Idle Times Bike Shop Eastham | Black | M | 5324607 | 5059526345138 |
+| [Rapha Pro Team Training Cycling Bib Shorts (Men's)](https://trek.locally.com/product/1914868/rapha-47307?store=20196) | $210.00 | $210 / 0.0% | rapha_locally_widget | Bike Board and Ski | Black | M | 5324607 | 5059526345138 |
 | [Rapha Pro Team Training Cycling Bib Shorts (Men's)](https://trek.locally.com/product/1914868/rapha-47307?store=33476) | $219.95 | $210 / -4.7% | rapha_locally_widget | Rotations Bicycle Center | Black | M | 5324607 | 5059526345138 |
 | [Rapha Pro Team Training Cycling Jersey (Men's)](https://trek.locally.com/product/1914858/rapha-47291?store=66725) | $43.50 | $145 / 70.0% | rapha_locally_widget | Mead's Bike Shop | White | M | 5324502 | 5059526346517 |
 | [Rapha Pro Team Training Cycling Jersey (Men's)](https://trek.locally.com/product/1914858/rapha-47291?store=159020) | $43.50 | $145 / 70.0% | rapha_locally_widget | Trek Bicycle Peoria | White | M | 5324502 | 5059526346517 |
@@ -61,4 +63,4 @@ Scope: selected men's Rapha SKUs. Sizes: M. Includes Trek US online and public L
 - Note: Local discovery uses a deterministic CONUS grid. Saturated grid responses are reported as coverage gaps and never treated as no stock.
 - Note: Local stock observations are preserved even when store-detail price validation fails; only verified prices enter the offer table.
 
-- Comparison: compared against 2026-12-26; changes=0
+- Comparison: compared against 2026-12-27; changes=2
