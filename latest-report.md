@@ -1,4 +1,4 @@
-# Trek 每日价格扫描 — 2026-12-28
+# Trek 每日价格扫描 — 2026-12-29
 
 状态：**COMPLETE**
 
@@ -6,16 +6,16 @@
 
 ## 覆盖与健康
 
-- 扫描时间：2026-12-28 16:37–16:49 PST
+- 扫描时间：2026-12-29 14:12–14:25 PST
 - Profile：`conus`
-- 成功报价：564
+- 成功报价：565
 - Coverage cells：`{"complete": 1881, "subdivided": 114}`
-- Offer tasks：`{"complete": 564, "ignored": 79}`
+- Offer tasks：`{"complete": 565, "ignored": 81}`
 - Trek 官方美国本土店铺：1869
 - Locally 可扫描店铺：1420
 - 有门店标记的州/DC：49
 - 缺失门店标记的州/DC：无
-- 有库存的门店-变体对：564
+- 有库存的门店-变体对：565
 - 已发现但尚未完成逐店取价：0
 - 饱和网格（含已细分父节点）：114
 - Source errors：0
@@ -26,7 +26,6 @@
 
 | 价格 | MSRP | 门店 | 地点 | 颜色 | 尺码 | UPC |
 | ---: | ---: | --- | --- | --- | --- | --- |
-| [$2,159.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=11006) | $3,799.99 | SCHEELS ALL SPORTS | Sioux City, IA | Dark Star to Bronze Age Fade | 56 | 197216282051 |
 | [$2,499.93](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=332087) | $3,799.99 | Trek Bicycle Alamo Heights | San Antonio, TX | Dark Star to Bronze Age Fade | 56 | 197216282051 |
 | [$2,499.93](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=255165) | $3,799.99 | Trek Bicycle Alexandria South | Alexandria, VA | Dark Star to Bronze Age Fade | 56 | 197216282051 |
 | [$2,499.93](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=240703) | $3,799.99 | Trek Bicycle Clear Lake | Houston, TX | Dark Star to Bronze Age Fade | 56 | 197216282051 |
@@ -53,6 +52,27 @@
 | [$2,699.97](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=21597) | $3,799.99 | The Bicycle Outfitter | Los Altos, CA | Dark Star to Bronze Age Fade | 56 | 197216282051 |
 | [$2,699.97](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=20139) | $3,799.99 | The Hub Bicycles | Athens, GA | Ivy Smoke | 56 | 197216282235 |
 | [$2,699.97](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=42770) | $3,799.99 | Trek of CLT - South Charlotte | Charlotte, NC | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=67934) | $3,799.99 | Bicycle Way of Life | Eugene, OR | Ivy Smoke | 56 | 197216282235 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=58437) | $3,799.99 | Bicycle X-Change Shops | Wichita, KS | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=58437) | $3,799.99 | Bicycle X-Change Shops | Wichita, KS | Ivy Smoke | 56 | 197216282235 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=58437) | $3,799.99 | Bicycle X-Change Shops | Wichita, KS | Era White/Glowstick/Coral Fade | 56 | 197216282327 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=432758) | $3,799.99 | BonduBikes | Bondurant, IA | Ivy Smoke | 56 | 197216282235 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=406907) | $3,799.99 | Cycle Loft | Burlington, MA | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=143059) | $3,799.99 | Danny's Cycles - Darien | Darien, CT | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=108372) | $3,799.99 | Hawley's Bicycle World Inc. | Fayetteville, NC | Ivy Smoke | 56 | 197216282235 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=159150) | $3,799.99 | Ken's Bike Shop | Winston-Salem, NC | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=17489) | $3,799.99 | Landry's Bicycles - Westboro | Westborough, MA | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=108724) | $3,799.99 | Longmont Bicycle Company | Longmont, CO | Ivy Smoke | 56 | 197216282235 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=35708) | $3,799.99 | Marty's Bicycle Shop | Muncy, PA | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=109142) | $3,799.99 | Phat Tire Bike Shop | Tulsa, OK | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=21432) | $3,799.99 | The Spoke Shop | Billings, MT | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=17526) | $3,799.99 | Trek Bicycle Ellicott City | Ellicott City, MD | Ivy Smoke | 56 | 197216282235 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=167575) | $3,799.99 | Trek Bicycle Gahanna | Gahanna, OH | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=307538) | $3,799.99 | Trek Bicycle Greensboro | Greensboro, NC | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=167584) | $3,799.99 | Trek Bicycle Store Coeur d'Alene | Coeur d'Alene, ID | Ivy Smoke | 56 | 197216282235 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=153363) | $3,799.99 | Trek Bicycle Towson | Towson, MD | Dark Star to Bronze Age Fade | 56 | 197216282051 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=278999) | $3,799.99 | Trek Bicycle Waldorf | Waldorf, MD | Ivy Smoke | 56 | 197216282235 |
+| [$2,699.99](https://trek.locally.com/product/2331048/trek-domane-sl-5-gen-4?store=206721) | $3,799.99 | Village Bike | Hobe Sound, FL | Dark Star to Bronze Age Fade | 56 | 197216282051 |
 
 ### Trek Domane SL 6 Gen 4
 
@@ -60,6 +80,7 @@
 | ---: | ---: | --- | --- | --- | --- | --- |
 | [$3,599.93](https://trek.locally.com/product/2337271/trek-domane-sl-6-gen-4?store=107600) | $5,149.99 | Chain Reaction Bicycles | Redwood City, CA | Marianas Blue | 56 | 197216040613 |
 | [$3,599.99](https://trek.locally.com/product/2327630/trek-domane-sl-6-gen-4-click-here-for-sale-price?store=32813) | $4,699.99 | Brookside Bikes | Mifflinburg, PA | Dark Star to Bronze Age Fade | 56 | 197216238867 |
+| [$3,749.99](https://trek.locally.com/product/2337271/trek-domane-sl-6-gen-4?store=25550) | $5,149.99 | Liberty Bicycles | Asheville, NC | Marianas Blue | 56 | 197216040613 |
 | [$3,799.93](https://trek.locally.com/product/2337271/trek-domane-sl-6-gen-4?store=245403) | $5,149.99 | Trek Bicycle Franklin | Franklin, TN | Marianas Blue | 56 | 197216040613 |
 | [$3,999.93](https://trek.locally.com/product/2082677/trek-domane-sl-6-gen-4?store=106842) | $5,149.99 | All American Bicycle Center | Damascus, MD | Lunar Silver | 56 | 197216040705 |
 | [$3,999.93](https://trek.locally.com/product/2327630/trek-domane-sl-6-gen-4-click-here-for-sale-price?store=13500) | $4,699.99 | Trek Bicycle Beaverton | Beaverton, OR | Dark Star to Bronze Age Fade | 56 | 197216238867 |
@@ -79,7 +100,6 @@
 | [$3,999.93](https://trek.locally.com/product/2327630/trek-domane-sl-6-gen-4-click-here-for-sale-price?store=361969) | $4,699.99 | Trek Bicycle Reno | Reno, NV | Era White/Glowstick/Coral Fade | 56 | 197216239130 |
 | [$3,999.93](https://trek.locally.com/product/2327630/trek-domane-sl-6-gen-4-click-here-for-sale-price?store=332086) | $4,699.99 | Trek Bicycle San Antonio North | San Antonio, TX | Dark Star to Bronze Age Fade | 56 | 197216238867 |
 | [$3,999.93](https://trek.locally.com/product/2327630/trek-domane-sl-6-gen-4-click-here-for-sale-price?store=37154) | $4,699.99 | Trek Bicycle South Bay | Bonita, CA | Dark Star to Bronze Age Fade | 56 | 197216238867 |
-| [$3,999.99](https://trek.locally.com/product/2327630/trek-domane-sl-6-gen-4-click-here-for-sale-price?store=32795) | $4,699.99 | Wolverton's Cycling & Fitness | Reading, PA | Dark Star to Bronze Age Fade | 56 | 197216238867 |
 
 ### Trek Checkpoint SL 5 AXS Gen 3
 
@@ -118,6 +138,7 @@
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=20224) | $4,399.99 | Freewheel Bike Eden Prairie | Eden Prairie, MN | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=16810) | $4,399.99 | Freewheel Bike Minnetonka | Minnetonka, MN | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=204249) | $4,399.99 | Freewheel Bike Richfield | Richfield, MN | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
+| [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=204251) | $4,399.99 | Freewheel Bike Woodbury | Woodbury, MN | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=21868) | $4,399.99 | Gateway Cycle | Oakdale, MN | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=13855) | $4,399.99 | Gregg's Greenlake Cycle | Seattle, WA | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=230164) | $4,399.99 | Gregg's Lynnwood Cycle | Lynnwood, WA | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
@@ -134,7 +155,6 @@
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=18374) | $4,399.99 | Trek Bicycle Cary | Cary, NC | Era White/Buff Beige | ML | 197216228257 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=240704) | $4,399.99 | Trek Bicycle Champions | Spring, TX | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=231365) | $4,399.99 | Trek Bicycle Cincinnati Blue Ash | Cincinnati, OH | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
-| [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=231366) | $4,399.99 | Trek Bicycle Cincinnati West Chester | West Chester Township, OH | Era White/Buff Beige | ML | 197216228257 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=32937) | $4,399.99 | Trek Bicycle Columbus Dublin | Columbus, OH | Era White/Buff Beige | ML | 197216228257 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=11193) | $4,399.99 | Trek Bicycle Concord | Concord, NH | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=240684) | $4,399.99 | Trek Bicycle Cypress | Cypress, TX | Era White/Buff Beige | ML | 197216228257 |
@@ -182,6 +202,7 @@
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=167580) | $4,399.99 | Trek Bicycle Tukwila Southcenter | Tukwila, WA | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=33132) | $4,399.99 | Trek Bicycle Upper East Side | New York City, NY | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=21824) | $4,399.99 | Trek Bicycle Ventura | Ventura, CA | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
+| [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=255179) | $4,399.99 | Trek Bicycle Vienna | Vienna, VA | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=16954) | $4,399.99 | Trek Bicycle Washington D.C. Georgetown | Washington, DC | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=32714) | $4,399.99 | Trek Bicycle Wayne | Wayne, PA | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
 | [$3,699.99](https://trek.locally.com/product/2315135/trek-checkpoint-sl-6-axs-gen-3?store=121021) | $4,399.99 | Trek Bicycle Westlake Village | Westlake Village, CA | Dark Green/Ivy Smoke Splatter | ML | 197216228196 |
@@ -191,14 +212,15 @@
 
 ## 较上次完整 conus 扫描的变化
 
-对比基准：2026-12-27 12:39–12:51 PST → 2026-12-28 16:37–16:49 PST
+对比基准：2026-12-28 16:37–16:49 PST → 2026-12-29 14:12–14:25 PST
 
-- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Landry's Bicycles - Westboro
-- 涨价：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Gateway Cycle $2,699.99 → $2,999.99
-- 涨价：Trek Checkpoint SL 5 AXS Gen 3 / Lava/Black Olive / ML / Gateway Cycle $2,699.99 → $2,999.99
-- 涨价：Trek Checkpoint SL 6 AXS Gen 3 / Dark Green/Ivy Smoke Splatter / ML / Gateway Cycle $3,329.99 → $3,699.99
-- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Free-Flite Bicycles - Canton Rd.
-- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Beverly Hills
+- 新增库存：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Lancaster
+- 新增库存：Trek Checkpoint SL 6 AXS Gen 3 / Dark Green/Ivy Smoke Splatter / ML / Freewheel Bike Woodbury
+- 新增库存：Trek Checkpoint SL 6 AXS Gen 3 / Dark Green/Ivy Smoke Splatter / ML / Trek Bicycle Vienna
+- 新增库存：Trek Domane SL 6 Gen 4 / Marianas Blue / 56 / Liberty Bicycles
+- 库存消失：Trek Domane SL 5 Gen 4 / Dark Star to Bronze Age Fade / 56 / SCHEELS ALL SPORTS
+- 库存消失：Trek Checkpoint SL 5 AXS Gen 3 / Trek Black/Matte Carbon Smoke / ML / Trek Bicycle Houston Westchase
+- 库存消失：Trek Checkpoint SL 6 AXS Gen 3 / Era White/Buff Beige / ML / Trek Bicycle Cincinnati West Chester
 
 ## 数据质量规则
 
